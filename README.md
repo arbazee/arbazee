@@ -14,6 +14,7 @@
 ### PROJECTS
 - [JioHotstar - Live Stream OTT app - 50M+ downloads](https://play.google.com/store/apps/details?id=in.startv.hotstar&hl=en_IN&pli=1)
 - [JioCinema - Live Stream OTT app - 20M+ downloads](https://play.google.com/store/apps/details?id=com.jio.media.ondemand&hl=en_IN)
+- [C5 CDR Analyzer - 50K+ downloads](https://play.google.com/store/apps/details?id=com.prosoft.CDR_Analyzer&hl=en_IN&pli=1)
 
 ### EDUCATIONAL QUALIFICATIONS    
 B.E. Electronics & Communication,  VTU | 2011 – 2015
